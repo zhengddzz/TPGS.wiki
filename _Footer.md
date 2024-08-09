@@ -1,1 +1,0 @@
-[安装](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide) - [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet) - [常见问题](https://github.com/onevcat/Kingfisher/wiki/FAQ) - [下载软件](http://onevcat.github.io/Kingfisher/)
