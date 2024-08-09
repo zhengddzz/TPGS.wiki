@@ -1,1 +1,1 @@
-# 这里是[测试点生成软件](https://tpgs.zhengddzz.fun/)在github**唯一**官方帮助文档，其他均为非官方！
+这里是[测试点生成软件](https://tpgs.zhengddzz.fun/)在github**唯一**官方帮助文档，其他均为非官方！
